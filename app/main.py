@@ -48,7 +48,7 @@ def raiz(resp: Response):
         contador = contador_local
         origen = "memoria de la réplica"
     cerrar(resp)
-    return {"replica": REPLICA, "contador": contador, "contador_en": origen, "version": VERSION, "lento": lento}
+    return {"replica": REPLICA, "contador": contador, "contador_en": origen, "version": VERSION, "lento": lento, "equipo": "CodeBot"}
 
 
 @app.get("/health")
